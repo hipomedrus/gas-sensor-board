@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "GasAnalyzer") (type "KiCad") (uri "${KIPRJMOD}/libraries/GasAnalyzer.kicad_sym") (options "") (descr "Project symbols"))
+)

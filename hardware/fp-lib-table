@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "GasAnalyzer") (type "KiCad") (uri "${KIPRJMOD}/libraries/GasAnalyzer.pretty") (options "") (descr "Project footprints"))
+  (lib (name "Arduino_MountingHole") (type "KiCad") (uri "${KIPRJMOD}/libraries/Arduino_MountingHole.pretty") (options "") (descr "Preserved custom mounting holes"))
+)

@@ -1,0 +1,35 @@
+
+# Local credentials, personal data, editor caches and generated archives
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+keystore.properties
+local.properties
+.history/
+.idea/
+.directory
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+*.tar.gz
+*.7z
+
+# KiCad local state and automatic backups (design libraries stay tracked)
+*.kicad_prl
+*.lck
+*-backups/
+_restore_backup_*/
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+
+# Reproducible KiCad exports
+/outputs/*
+!/outputs/README.md
